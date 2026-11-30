@@ -1,0 +1,15 @@
+[project]
+name = "qa-review-lens"
+version = "0.1.0"
+description = "Review selected test code against six QA quality rules with GigaChat"
+requires-python = ">=3.10"
+
+[project.scripts]
+qa-review = "qa_review.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["qa_review*"]
